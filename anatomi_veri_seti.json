@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "sistem": "İskelet Sistemi",
+    "bolge": "Alt Ekstremite",
+    "terim_latince": "Os Femoris",
+    "terim_turkce": "Uyluk Kemiği",
+    "tanim": "İnsan vücudunun en uzun, en kalın ve en güçlü kemiğidir. Kalça eklemi (articulatio coxae) ile diz eklemi (articulatio genus) arasında uzanır.",
+    "onemli_yapi": "Caput femoris (Femur başı), Collum femoris (Femur boynu), Trochanter major.",
+    "gorsel": "femur.png"
+  },
+  {
+    "id": 2,
+    "sistem": "İskelet Sistemi",
+    "bolge": "Alt Ekstremite",
+    "terim_latince": "Patella",
+    "terim_turkce": "Diz Kapağı Kemiği",
+    "tanim": "Vücudun en büyük susamsı (sesamoid) kemiğidir. Diz ekleminin önünde bulunur ve quadriceps femoris kasının tendonunun içine yerleşmiştir.",
+    "onemli_yapi": "Basis patellae (Üst geniş kısım), Apex patellae (Alt sivri kısım).",
+    "gorsel": "patella.png"
+  },
+  {
+    "id": 3,
+    "sistem": "İskelet Sistemi",
+    "bolge": "Alt Ekstremite",
+    "terim_latince": "Tibia",
+    "terim_turkce": "Kaval Kemiği",
+    "tanim": "Bacağın iç (medial) kısmında bulunan, vücudun ağırlığını topuğa aktaran ana, kalın bacak kemiğidir.",
+    "onemli_yapi": "Tuberositas tibiae, Malleolus medialis (İç ayak bileği çıkıntısı).",
+    "gorsel": "tibia.png"
+  },
+  {
+    "id": 4,
+    "sistem": "İskelet Sistemi",
+    "bolge": "Alt Ekstremite",
+    "terim_latince": "Fibula",
+    "terim_turkce": "Baldır Kemiği",
+    "tanim": "Bacağın dış (lateral) kısmında yer alan ince kemiktir. Doğrudan vücut ağırlığını taşımaz ancak kasların tutunması ve ayak bileği ekleminin stabilitesi için kritik öneme sahiptir.",
+    "onemli_yapi": "Caput fibulae (Fibula başı), Malleolus lateralis (Dış ayak bileği çıkıntısı).",
+    "gorsel": "fibula.png"
+  },
+  {
+    "id": 5,
+    "sistem": "İskelet Sistemi",
+    "bolge": "Alt Ekstremite",
+    "terim_latince": "Talus",
+    "terim_turkce": "Aşık Kemiği",
+    "tanim": "Ayak bileği eklemini (articulatio talocruralis) oluşturmak üzere tibia ve fibula ile eklemleşen tarsal kemiktir. Vücut ağırlığını bacaklardan ayağa iletir.",
+    "onemli_yapi": "Trochlea tali, Caput tali.",
+    "gorsel": "talus.png"
+  },
+  {
+    "id": 6,
+    "sistem": "İskelet Sistemi",
+    "bolge": "Alt Ekstremite",
+    "terim_latince": "Calcaneus",
+    "terim_turkce": "Topuk Kemiği",
+    "tanim": "Ayak bileği (tarsal) kemiklerinin en büyüğüdür. Topuğu oluşturur ve yürüme sırasında yere temas eden ilk büyük kemik yapısıdır.",
+    "onemli_yapi": "Tuber calcanei (Aşil tendonunun tutunduğu yer).",
+    "gorsel": "calcaneus.png"
+  },
+  {
+    "id": 7,
+    "sistem": "İskelet Sistemi",
+    "bolge": "Üst Ekstremite",
+    "terim_latince": "Clavicula",
+    "terim_turkce": "Köprücük Kemiği",
+    "tanim": "Gövde ile üst ekstremiteyi birbirine bağlayan, yatay olarak yerleşmiş 'S' şeklinde uzun bir kemiktir.",
+    "onemli_yapi": "Extremitas sternalis (Göğüs kemiği ucu), Extremitas acromialis (Kürek kemiği ucu).",
+    "gorsel": "clavicula.png"
+  },
+  {
+    "id": 8,
+    "sistem": "İskelet Sistemi",
+    "bolge": "Üst Ekstremite",
+    "terim_latince": "Scapula",
+    "terim_turkce": "Kürek Kemiği",
+    "tanim": "Göğüs kafesinin arka-üst kısmında yer alan, yassı ve üçgen şeklinde bir kemiktir. Omuz ekleminin (articulatio humeri) arka kısmını oluşturur.",
+    "onemli_yapi": "Spina scapulae, Acromion, Cavitas glenoidalis (Humerus başının oturduğu çukur).",
+    "gorsel": "scapula.png"
+  },
+  {
+    "id": 9,
+    "sistem": "İskelet Sistemi",
+    "bolge": "Üst Ekstremite",
+    "terim_latince": "Humerus",
+    "terim_turkce": "Kol Kemiği",
+    "tanim": "Üst ekstremitenin en uzun ve en büyük kemiğidir. Omuz ile dirsek arasında yer alır.",
+    "onemli_yapi": "Caput humeri, Tuberculum majus, Fossa olecrani (Dirsek çukuru).",
+    "gorsel": "humerus.png"
+  },
+  {
+    "id": 10,
+    "sistem": "İskelet Sistemi",
+    "bolge": "Üst Ekstremite",
+    "terim_latince": "Radius",
+    "terim_turkce": "Döner Kemik",
+    "tanim": "Ön kolun dış (lateral - başparmak tarafı) kısmında yer alan kemiktir. Ön kolun dönme (pronasyon ve supinasyon) hareketlerinde etkilidir.",
+    "onemli_yapi": "Caput radii (Radius başı), Tuberositas radii.",
+    "gorsel": "radius.png"
+  },
+  {
+    "id": 11,
+    "sistem": "İskelet Sistemi",
+    "bolge": "Üst Ekstremite",
+    "terim_latince": "Ulna",
+    "terim_turkce": "Dirsek Kemiği",
+    "tanim": "Ön kolun iç (medial - serçe parmak tarafı) kısmında yer alan, dirsek ekleminin temel stabilizatörü olan kemiktir.",
+    "onemli_yapi": "Olecranon (Dirsek çıkıntısı), Incisura trochlearis.",
+    "gorsel": "ulna.png"
+  },
+  {
+    "id": 12,
+    "sistem": "İskelet Sistemi",
+    "bolge": "Üst Ekstremite",
+    "terim_latince": "Os Scaphoideum",
+    "terim_turkce": "Skafoid (Kayıksı) Kemik",
+    "tanim": "El bileği (karpal) kemiklerinin proksimal sırasının en dışta olanıdır. El bileği kırıklarında en sık kırılan kemiktir.",
+    "onemli_yapi": "Tuberculum ossis scaphoidei.",
+    "gorsel": "scaphoideum.png"
+  },
+  {
+    "id": 13,
+    "sistem": "İskelet Sistemi",
+    "bolge": "Kafatası (Neurocranium)",
+    "terim_latince": "Os Frontale",
+    "terim_turkce": "Alın Kemiği",
+    "tanim": "Kafatasının ön kısmını ve göz çukurlarının (orbita) tavanını oluşturan tek (tekil) kemiktir.",
+    "onemli_yapi": "Squama frontalis, Sinus frontalis (Alın sinüsü), Margo supraorbitalis.",
+    "gorsel": "frontale.png"
+  },
+  {
+    "id": 14,
+    "sistem": "İskelet Sistemi",
+    "bolge": "Kafatası (Neurocranium)",
+    "terim_latince": "Os Parietale",
+    "terim_turkce": "Duvar Kemiği",
+    "tanim": "Kafatasının yan ve üst duvarlarının büyük bir bölümünü oluşturan çift (sağlı-sollu) kemiktir.",
+    "onemli_yapi": "Sutura sagittalis (İki parietal kemik arasındaki eklem), Sutura coronalis.",
+    "gorsel": "parietale.png"
+  },
+  {
+    "id": 15,
+    "sistem": "İskelet Sistemi",
+    "bolge": "Kafatası (Neurocranium)",
+    "terim_latince": "Os Occipitale",
+    "terim_turkce": "Art Kafa Kemiği",
+    "tanim": "Kafatasının arka ve alt kısmını oluşturan kemiktir. Beyin ile omurilik arasındaki bağlantı deliğini barındırır.",
+    "onemli_yapi": "Foramen magnum (Büyük delik), Condylus occipitalis (Boyun omuru ile eklemleşen kısım).",
+    "gorsel": "occipitale.png"
+  },
+  {
+    "id": 16,
+    "sistem": "İskelet Sistemi",
+    "bolge": "Kafatası (Neurocranium)",
+    "terim_latince": "Os Temporale",
+    "terim_turkce": "Şakak Kemiği",
+    "tanim": "Kafatasının yan ve alt kısmında yer alan karmaşık yapılı çift kemiktir. İşitme ve denge organlarını içinde barındırır.",
+    "onemli_yapi": "Pars squamosa, Pars petrosa (İç kulağın bulunduğu sert kısım), Processus mastoideus.",
+    "gorsel": "temporale.png"
+  },
+  {
+    "id": 17,
+    "sistem": "İskelet Sistemi",
+    "bolge": "Kafatası (Viscerocranium)",
+    "terim_latince": "Maxilla",
+    "terim_turkce": "Üst Çene Kemiği",
+    "tanim": "Yüzün merkezinde yer alan, üst dişleri taşıyan ve burun boşluğu ile göz çukurlarının oluşumuna katılan çift kemiktir.",
+    "onemli_yapi": "Processus alveolaris (Diş yuvalarının bulunduğu kısım), Sinus maxillaris.",
+    "gorsel": "maxilla.png"
+  },
+  {
+    "id": 18,
+    "sistem": "İskelet Sistemi",
+    "bolge": "Kafatası (Viscerocranium)",
+    "terim_latince": "Mandibula",
+    "terim_turkce": "Alt Çene Kemiği",
+    "tanim": "Yüz iskeletinin en büyük ve en güçlü kemiğidir. Kafatasının tek hareketli eklemine (temporomandibular eklem) sahip kemiğidir.",
+    "onemli_yapi": "Corpus mandibulae, Ramus mandibulae, Processus condylaris.",
+    "gorsel": "mandibula.png"
+  },
+  {
+    "id": 19,
+    "sistem": "Kas Sistemi",
+    "bolge": "Baş ve Boyun",
+    "terim_latince": "Musculus Sternocleidomastoideus",
+    "terim_turkce": "Boyun Döndürücü Kas",
+    "tanim": "Boynun yan tarafında çapraz uzanan, başı sağa-sola döndürmeye ve öne eğmeye yarayan kalın kastır.",
+    "onemli_yapi": "Sternum (göğüs kemiği), Clavicula (köprücük) ve Processus mastoideus'a tutunur.",
+    "gorsel": "sternocleidomastoideus.png"
+  },
+  {
+    "id": 20,
+    "sistem": "Kas Sistemi",
+    "bolge": "Gövde (Göğüs)",
+    "terim_latince": "Musculus Pectoralis Major",
+    "terim_turkce": "Büyük Göğüs Kası",
+    "tanim": "Göğsün ön duvarını kaplayan, yelpaze şeklindeki büyük kastır. Kola adduksiyon (vücuda yaklaştırma) ve iç rotasyon yaptırır.",
+    "onemli_yapi": "Clavicula, Sternum ve Humerus'a tutunur.",
+    "gorsel": "pectoralis_major.png"
+  },
+  {
+    "id": 21,
+    "sistem": "Kas Sistemi",
+    "bolge": "Gövde (Sırt)",
+    "terim_latince": "Musculus Trapezius",
+    "terim_turkce": "Trapez Kası",
+    "tanim": "Ensededen sırtın ortasına kadar inen, omuzları yukarı kaldıran (omuz silkme) ve kürek kemiğini hareket ettiren geniş, üçgen şeklinde kastır.",
+    "onemli_yapi": "Occipital kemik, omurlar ve Scapula'ya tutunur.",
+    "gorsel": "trapezius.png"
+  },
+  {
+    "id": 22,
+    "sistem": "Kas Sistemi",
+    "bolge": "Gövde (Sırt)",
+    "terim_latince": "Musculus Latissimus Dorsi",
+    "terim_turkce": "Geniş Sırt Kası",
+    "tanim": "Sırtın alt kısmını kaplayan, vücudun en geniş kasıdır. Kola ekstansiyon (arkaya çekme), adduksiyon ve iç rotasyon yaptırır (barfiks/yüzme kası).",
+    "onemli_yapi": "Bel omurları, pelvis ve Humerus'a tutunur.",
+    "gorsel": "latissimus_dorsi.png"
+  },
+  {
+    "id": 23,
+    "sistem": "Kas Sistemi",
+    "bolge": "Gövde (Karın)",
+    "terim_latince": "Musculus Rectus Abdominis",
+    "terim_turkce": "Düz Karın Kası",
+    "tanim": "Karın ön duvarında dikey olarak uzanan, halk arasında 'baklava' olarak bilinen kastır. Gövdeyi öne eğer (mekik hareketi).",
+    "onemli_yapi": "Intersectiones tendineae (Kasın boğum boğum görünmesini sağlayan tendonlar).",
+    "gorsel": "rectus_abdominis.png"
+  },
+  {
+    "id": 24,
+    "sistem": "Kas Sistemi",
+    "bolge": "Gövde (Solunum)",
+    "terim_latince": "Diaphragma",
+    "terim_turkce": "Diyafram",
+    "tanim": "Göğüs ve karın boşluğunu birbirinden ayıran, temel solunum kasıdır. Kasıldığında aşağı inerek akciğerlere hava dolmasını sağlar.",
+    "onemli_yapi": "Hiatus aorticus, Hiatus oesophageus, Foramen venae cavae (İçinden geçen önemli damar ve boruların delikleri).",
+    "gorsel": "diaphragma.png"
+  },
+  {
+    "id": 25,
+    "sistem": "Kas Sistemi",
+    "bolge": "Üst Ekstremite (Omuz)",
+    "terim_latince": "Musculus Deltoideus",
+    "terim_turkce": "Omuz Kası",
+    "tanim": "Omuz eklemini bir apolet gibi saran, kola abduksiyon (vücuttan uzaklaştırma/yana açma) yaptıran temel kastır. Aşıların en sık yapıldığı yerdir.",
+    "onemli_yapi": "Clavicula, Acromion ve Humerus'taki tuberositas deltoidea'ya tutunur.",
+    "gorsel": "deltoideus.png"
+  },
+  {
+    "id": 26,
+    "sistem": "Kas Sistemi",
+    "bolge": "Üst Ekstremite (Kol)",
+    "terim_latince": "Musculus Biceps Brachii",
+    "terim_turkce": "İki Başlı Kol Kası",
+    "tanim": "Kolun ön kısmında yer alan, dirseğe fleksiyon (bükme) ve ön kola supinasyon (avuç içini yukarı döndürme) yaptıran kastır.",
+    "onemli_yapi": "Caput longum (uzun baş), Caput breve (kısa baş), Radius'a tutunur.",
+    "gorsel": "biceps_brachii.png"
+  },
+  {
+    "id": 27,
+    "sistem": "Kas Sistemi",
+    "bolge": "Üst Ekstremite (Kol)",
+    "terim_latince": "Musculus Triceps Brachii",
+    "terim_turkce": "Üç Başlı Kol Kası",
+    "tanim": "Kolun arka kısmını kaplayan, dirseğe ekstansiyon (kolu düzleştirme) yaptıran tek ve çok güçlü bir kastır.",
+    "onemli_yapi": "Caput longum, laterale ve mediale; Ulna'daki olecranon'a tutunur.",
+    "gorsel": "triceps_brachii.png"
+  },
+  {
+    "id": 28,
+    "sistem": "Kas Sistemi",
+    "bolge": "Alt Ekstremite (Kalça)",
+    "terim_latince": "Musculus Gluteus Maximus",
+    "terim_turkce": "Büyük Kalça Kası",
+    "tanim": "Vücudun en kalın ve en kaba kasıdır. Uyluğa ekstansiyon (arkaya çekme) yaptırır. Merdiven çıkarken veya ayağa kalkarken çok aktiftir.",
+    "onemli_yapi": "Pelvis kemiklerinden Femur'a ve tractus iliotibialis'e uzanır.",
+    "gorsel": "gluteus_maximus.png"
+  },
+  {
+    "id": 29,
+    "sistem": "Kas Sistemi",
+    "bolge": "Alt Ekstremite (Uyluk)",
+    "terim_latince": "Musculus Quadriceps Femoris",
+    "terim_turkce": "Dört Başlı Uyluk Kası",
+    "tanim": "Uyluğun ön kısmını kaplayan, dört ayrı baştan oluşan devasa kastır. Bacağın temel ekstansörüdür (dizi düzleştirir) ve yürümenin ana motorudur.",
+    "onemli_yapi": "Rectus femoris, Vastus lateralis, medialis, intermedius; Patella üzerinden Tibia'ya tutunur.",
+    "gorsel": "quadriceps_femoris.png"
+  },
+  {
+    "id": 30,
+    "sistem": "Kas Sistemi",
+    "bolge": "Alt Ekstremite (Baldır)",
+    "terim_latince": "Musculus Gastrocnemius",
+    "terim_turkce": "İkiz Baldır Kası",
+    "tanim": "Baldırın arkasındaki o belirgin, iki karınlı kastır. Ayağa plantar fleksiyon (parmak ucunda yükselme) yaptırır.",
+    "onemli_yapi": "Femur'dan başlar, Aşil tendonu (Tendo calcaneus) ile topuk kemiğine (Calcaneus) tutunur.",
+    "gorsel": "gastrocnemius.png"
+  }
+]
